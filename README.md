@@ -5,7 +5,7 @@ This is the repository for my Advent of Code attempts.
 The plan for these attempts is to do each day in a random language alongside a random constraint, and a random penalty. Each day before we start the challenge, I will determine the parameters of the attempt for that day. If the given restraint du jour has been broken, a random punishment will be applied &mdash; either for the following day &mdash; or for the rest of the current attempt. Below is defined each of the restraints and punishments that can be applied to each attempt.
 
 ### Restraints
-Any `break` from these restraints will `result` in a `penalty` determined by either `Twitch Chat`/`YouTube Comments` or `myself`. If a restraint has been `successfully` completed, a `reward` may be determined by either `Twitch Chat`/`YouTube Comments` or `myself`.
+Any `break` from these restraints will `result` in a `penalty` determined by either `Twitch Chat`/`YouTube Comments` or `myself`. If a restraint has been `successfully` completed, a `reward` may be determined by either `Twitch Chat`/`YouTube Comments` or `myself`. If the stack effect has been applied, it is relevant to and must be applied to the `restraint`, `reward`, and/or `punishment`.
 
 | Name | Description
 | ---- | ----------- |
